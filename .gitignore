@@ -1,0 +1,36 @@
+# ---- Secrets & keys (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.key
+secrets.json
+.dev.vars
+
+# ---- Cloudflare / wrangler ----
+worker/.wrangler/
+worker/node_modules/
+worker/dist/
+.wrangler/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ---- Local scratch ----
+_chk*.js
+_c*.js
+_v*.js
+.playwright-cli/
+crop_*.png
+verify-*.png
+ai-panel*.png

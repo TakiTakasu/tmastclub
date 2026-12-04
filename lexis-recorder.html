@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="fonts/outlined.css" rel="stylesheet"/><style id="self-hosted-symbols">
+/* Self-hosted Material Symbols Outlined (no Google Fonts dependency).
+   The icon names are ligatures: font-feature-settings:"liga" turns
+   "mic" / "play_arrow" / "auto_graph" into real glyphs.
+   If the webfont fails to load, the JS below swaps in inline SVG so the
+   UI never degrades to showing raw English words. */
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("fonts/material-symbols-outlined.woff2") format("woff2");
+}
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "liga";
+  font-variant-ligatures: discretionary-ligatures;
+}
+</style><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0f131d;color:#dfe2f1;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "background": "#0f131d", "secondary": "#4edea3", "on-primary-fixed-variant": "#2f2ebe", "secondary-fixed": "#6ffbbe", "primary": "#c0c1ff", "on-tertiary-container": "#570032", "secondary-fixed-dim": "#4edea3", "inverse-surface": "#dfe2f1", "on-secondary": "#003824", "tertiary-fixed-dim": "#ffb0cd", "tertiary-container": "#f751a1", "on-primary-container": "#0d0096", "surface-container-high": "#262a35", "outline-variant": "#464554", "error-container": "#93000a", "on-background": "#dfe2f1", "surface-variant": "#313540", "on-primary": "#1000a9", "on-error": "#690005", "tertiary-fixed": "#ffd9e4", "outline": "#908fa0", "on-error-container": "#ffdad6", "on-tertiary": "#640039", "on-surface-variant": "#c7c4d7", "inverse-on-surface": "#2c303b", "surface-container": "#1c1f2a", "primary-fixed": "#e1e0ff", "on-tertiary-fixed-variant": "#8c0053", "primary-container": "#8083ff", "surface-tint": "#c0c1ff", "secondary-container": "#00a572", "on-secondary-container": "#00311f", "on-secondary-fixed-variant": "#005236", "on-tertiary-fixed": "#3e0022", "tertiary": "#ffb0cd", "surface-container-low": "#171b26", "surface-container-lowest": "#0a0e18", "on-surface": "#dfe2f1", "primary-fixed-dim": "#c0c1ff", "surface-bright": "#353944", "error": "#ffb4ab", "on-primary-fixed": "#07006c", "inverse-primary": "#494bd6", "on-secondary-fixed": "#002113", "surface": "#0f131d", "surface-container-highest": "#313540", "surface-dim": "#0f131d" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-lg": "1.5rem", "space-md": "1rem", "margin-sm": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter-sm": "0.75rem", "space-xl": "2rem", "margin": "1.25rem" }, "fontFamily": { "label-caps": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "label-mono-sm": ["JetBrains Mono"], "body-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-band-score": ["JetBrains Mono"] }, "fontSize": { "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }], "title-md": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-mono-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-band-score": ["22px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.18)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="IELTS NativeAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeLT5bW48ZCD7KQeXLkgJ_aPZzh_GHcjZ8f-BSxgDFL8XOEI8mKnyM-5v6KyXSgZPF9mItSORcVpj2AV9kwmpu5q9vWzyTmXtFtYkrfLXLAEfT4chRlyQNFFMXQVfqBktwOBvMTqFudwxr8ZH5SsbEe7XPMGatoFKsNAHsAXJcGkpa2Yv6LnUuFMtnf8wxNJs5wuEMvOw1lsXq6Lups-vPH5LfgWZGiR9g4tNFse56"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-on-surface">NativeAI</span><span class="font-label-caps text-label-caps uppercase px-space-xs py-0.5 rounded bg-secondary/15 text-secondary tracking-wider">Band 8.5 Sprint</span></div><span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Lexis Bank</span></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1 px-space-xs py-1 rounded-full bg-surface-container-high/80 text-secondary font-label-mono-sm text-label-mono-sm"><span class="material-symbols-outlined text-secondary text-base leading-none">local_fire_department</span><span>12D</span></div><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdLCs9wudlrxrUJpBfrmxdeMWPMCyCnPQxFK0HcMYvCtHzIs3blUo56Bk0OxagUsPxE-CqFCiLb8RVxVFi9gBN6ZaLqjp1565GUm-SssYEuDtZp9z87eYsjvyPENVmtc4o3IViBOywC7NezwL2kMaTfUSNGwkzl1gYx9N7UKC0I3oO75uf0YrC1Zi3plVAlUaet9zDZTQYwFSPbCmRilqCGDt3gfCrsw71l4fJb9MS"/><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface animate-pulse"></span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-space-xl">
+<!-- Atmospheric Ambient Glows (Behind Glass) -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-12 -left-16 w-56 h-56 bg-primary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-44 -right-12 w-64 h-64 bg-secondary/15 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+<!-- Header Intro & Quick Stats Counter -->
+<section class="flex flex-col gap-space-xs mt-space-sm mb-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-lg" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Cognitive Lexicon</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+<span>842 考官高频词条</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Band 9.0 词库与高分逻辑</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">解锁剑桥考官青睐的地道学术搭配与 PEEL 多维应答思维链</p>
+</section>
+<!-- 1. Search & Filter Bar -->
+<section class="flex flex-col gap-space-sm mb-space-lg">
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-xl pointer-events-none">search</span>
+<input class="w-full h-12 pl-11 pr-10 rounded-xl bg-surface-container-high/90 text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:bg-surface-container-highest shadow-sm transition-all" placeholder="搜索地道搭配、母语者替换词、话题..." type="text"/>
+<button aria-label="Clear or voice search" class="absolute right-3 p-1 rounded-lg text-outline hover:text-on-surface active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-lg">mic</span>
+</button>
+</div>
+<!-- Category Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5" id="topicFilterBar">
+<button class="px-space-sm py-1.5 rounded-full bg-secondary text-on-secondary font-label-caps text-label-caps whitespace-nowrap shadow-sm">
+        全部精选
+      </button>
+<button class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">
+        科技与AI
+      </button>
+<button class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">
+        生态环境
+      </button>
+<button class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">
+        文化认同
+      </button>
+<button class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">
+        全球化
+      </button>
+<button class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">
+        教育变革
+      </button>
+</div>
+</section>
+<!-- 2. Topic Card of the Day -->
+<section class="flex flex-col gap-space-md mb-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-primary/20 text-primary font-label-caps text-label-caps uppercase">Topic of the Day</span>
+<h2 class="font-title-md text-title-md text-on-surface">人工智能与未来工作形态</h2>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-bold">Band 8.5+</span>
+</div>
+<!-- Lexis Cards Container -->
+<div class="flex flex-col gap-space-sm">
+<!-- Card 1: Paradigm shift -->
+<div class="p-space-md rounded-xl bg-surface-container-high/70 backdrop-blur-md shadow-md flex flex-col gap-space-xs transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">paradigm shift</span>
+<button class="text-primary hover:text-primary-fixed active:scale-90 transition-transform" onclick="this.classList.toggle('text-secondary')">
+<span class="material-symbols-outlined text-base">volume_up</span>
+</button>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">/ˈpær.ə.daɪm ʃɪft/</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">根本性范式转变 · 彻底改变运作或思考方式的根本转变</span>
+</div>
+<button aria-label="Favorite collocation" class="text-outline hover:text-tertiary active:scale-90 transition-transform" onclick="const icon = this.querySelector('span'); const active = icon.style.fontVariationSettings.includes('1'); icon.style.fontVariationSettings = active ? '\'FILL\' 0' : '\'FILL\' 1'; this.classList.toggle('text-tertiary', !active);">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">star</span>
+</button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/60 mt-1 flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">考官范例语境 (Band 9)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+            "The integration of generative models marks a genuine <span class="text-secondary font-semibold">paradigm shift</span> in cognitive tasks, rendering routine synthesis obsolete."
+          </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-caps text-label-caps text-outline">高分场景：Part 3 技术影响论述</span>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary hover:text-primary-fixed active:scale-95 transition-transform" onclick="alert('已将 paradigm shift 加入下场模考语料！')">
+<span>加入下场模考</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Nuanced alternative to "Double-edged sword" -->
+<div class="p-space-md rounded-xl bg-surface-container-high/70 backdrop-blur-md shadow-md flex flex-col gap-space-xs transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-tertiary/20 text-tertiary font-label-caps text-label-caps">平庸表达替换</span>
+<span class="line-through text-outline font-body-sm text-body-sm">double-edged sword</span>
+</div>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="font-title-md text-title-md text-secondary font-bold">inherently dichotomous nature</span>
+<button class="text-secondary hover:text-secondary-fixed active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-base">volume_up</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">本质的双重两极性 · 摒弃俗套的比喻，展现严谨思辨力</span>
+</div>
+<button aria-label="Favorite collocation" class="text-outline hover:text-tertiary active:scale-90 transition-transform" onclick="const icon = this.querySelector('span'); const active = icon.style.fontVariationSettings.includes('1'); icon.style.fontVariationSettings = active ? '\'FILL\' 0' : '\'FILL\' 1'; this.classList.toggle('text-tertiary', !active);">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">star</span>
+</button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/60 mt-1 flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">psychology_alt</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">考官心智解读</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+            "We must acknowledge the <span class="text-secondary font-semibold">inherently dichotomous nature</span> of automated labor: it liberates human capacity while precipitating structural displacement."
+          </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-caps text-label-caps text-outline">高分场景：议论文深层辩证观点</span>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary hover:text-primary-fixed active:scale-95 transition-transform" onclick="alert('已加入智能高频词表！')">
+<span>加入下场模考</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Disrupt traditional labor markets -->
+<div class="p-space-md rounded-xl bg-surface-container-high/70 backdrop-blur-md shadow-md flex flex-col gap-space-xs transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md text-primary font-bold">disrupt traditional labor markets</span>
+<button class="text-primary hover:text-primary-fixed active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-base">volume_up</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">颠覆传统劳动力市场体系 · 动宾精准高阶学术搭配</span>
+</div>
+<button aria-label="Favorite collocation" class="text-outline hover:text-tertiary active:scale-90 transition-transform" onclick="const icon = this.querySelector('span'); const active = icon.style.fontVariationSettings.includes('1'); icon.style.fontVariationSettings = active ? '\'FILL\' 0' : '\'FILL\' 1'; this.classList.toggle('text-tertiary', !active);">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/60 mt-1 flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">考官范例语境 (Band 9)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+            "Rather than merely augmenting productivity, autonomous software will fundamentally <span class="text-secondary font-semibold">disrupt traditional labor markets</span>."
+          </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-caps text-label-caps text-outline">高分场景：经济与自动化深度反思</span>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary hover:text-primary-fixed active:scale-95 transition-transform" onclick="alert('已加入智能高频词表！')">
+<span>加入下场模考</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Examiner Thinking Formula (PEEL Interactive Framework) -->
+<section class="flex flex-col gap-space-sm mb-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface">PEEL 结构性考官思维链</h2>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">交互拆解</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">雅思口语 Part 3 与写作 Task 2 满分答题逻辑：严禁碎片化直觉式回答。</p>
+<!-- PEEL 4 Step Matrix Pills -->
+<div class="grid grid-cols-4 gap-space-xs mt-space-xs">
+<div class="p-space-xs flex flex-col items-center rounded-lg bg-surface-container-high text-center">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-bold">P</span>
+<span class="font-label-caps text-label-caps text-on-surface mt-0.5">Point</span>
+<span class="font-body-sm text-[10px] text-outline leading-tight">核心立论</span>
+</div>
+<div class="p-space-xs flex flex-col items-center rounded-lg bg-surface-container-high text-center">
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">E</span>
+<span class="font-label-caps text-label-caps text-on-surface mt-0.5">Explain</span>
+<span class="font-body-sm text-[10px] text-outline leading-tight">深层机理</span>
+</div>
+<div class="p-space-xs flex flex-col items-center rounded-lg bg-surface-container-high text-center">
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary font-bold">E</span>
+<span class="font-label-caps text-label-caps text-on-surface mt-0.5">Example</span>
+<span class="font-body-sm text-[10px] text-outline leading-tight">具体例证</span>
+</div>
+<div class="p-space-xs flex flex-col items-center rounded-lg bg-surface-container-high text-center">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-bold">L</span>
+<span class="font-label-caps text-label-caps text-on-surface mt-0.5">Link</span>
+<span class="font-body-sm text-[10px] text-outline leading-tight">回扣升华</span>
+</div>
+</div>
+<!-- Interactive Comparison Accordion: Band 6 vs Band 9 -->
+<div class="p-space-md rounded-xl bg-surface-container-high/80 shadow-lg flex flex-col gap-space-sm mt-space-xs">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-title-md text-title-md text-on-surface">实战辨析：AI 是否会让普通人失去工作？</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-outline font-label-mono-sm text-label-mono-sm">Part 3</span>
+</div>
+<!-- Band 6 Linear Logic (Collapsible Toggle) -->
+<div class="rounded-lg bg-surface-container-lowest/80 overflow-hidden">
+<button class="w-full p-space-sm flex items-center justify-between text-left hover:bg-surface-container-high/40 transition-colors" onclick="const content = document.getElementById('band6Content'); const icon = document.getElementById('band6Icon'); content.classList.toggle('hidden'); icon.classList.toggle('rotate-180');">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-caps text-label-caps">Band 6.0 线性局限思维</span>
+<span class="font-body-sm text-body-sm text-outline truncate max-w-[170px]">"I think AI is dangerous for jobs..."</span>
+</div>
+<span class="material-symbols-outlined text-outline text-lg transition-transform duration-200" id="band6Icon">expand_more</span>
+</button>
+<div class="hidden px-space-sm pb-space-sm flex flex-col gap-space-xs" id="band6Content">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            "I think AI is dangerous for jobs because many robots will replace factory workers. For example, in cars manufacturing, robots make cars fast. So people will lose their jobs."
+          </p>
+<div class="p-space-xs rounded bg-surface-container-high text-error font-body-sm text-[11px] leading-relaxed">
+            ⚠️ 考官评语：论述单一单向，缺乏因果论证纵深，举例过于泛化浅显，无多维推演。
+          </div>
+</div>
+</div>
+<!-- Band 9 Multi-faceted Perspective (Always Open) -->
+<div class="rounded-lg bg-surface-container-lowest/80 overflow-hidden">
+<div class="w-full p-space-sm flex items-center justify-between bg-primary/10">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-secondary text-on-secondary font-label-caps text-label-caps font-bold">Band 9.0 多维辨证思维</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">PEEL Complete</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+</div>
+<div class="p-space-sm flex flex-col gap-space-xs">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-secondary">[P] Point · 清晰立论：</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "It is improbable that AI will cause universal unemployment; rather, it will trigger an unprecedented <span class="text-secondary font-medium">polarization of professional skills</span>."
+            </p>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-primary">[E] Explain · 深层动因：</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "Because neural networks excel at iterative algorithmic tasks, cognitive capital shifts toward empathy, ethical judgment, and complex heuristic synthesis."
+            </p>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-tertiary">[E] Example · 严谨举证：</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "In radiological diagnostics, automated imaging systems expedite routine detection, allowing practitioners to pivot toward personalized clinical counseling."
+            </p>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-secondary">[L] Link · 回扣升华：</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              "Hence, employment is not annihilated, but fundamentally reconstituted along creative and affective dimensions."
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Daily 3-Minute Shadowing Exercise (口语跟读打卡) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-lg" style="font-variation-settings: 'FILL' 1;">record_voice_over</span>
+<h2 class="font-title-md text-title-md text-on-surface">每日 3 分钟跟读复述打卡</h2>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">今日目标 1/1</span>
+</div>
+<!-- Audio Player & Pitch Contour Card -->
+<div class="p-space-md rounded-xl bg-surface-container-high/85 backdrop-blur-md shadow-xl flex flex-col gap-space-md">
+<!-- Sentence Prompt Header -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-mono-sm text-label-mono-sm">RP British RP Accent</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold">142 WPM</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-outline" id="nativeTime">00:00 / 00:06</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium leading-relaxed mt-1" id="shadowSentence">
+          "The proliferation of automation will inevitably <span class="text-primary font-bold">engender a paradigm shift</span> in knowledge economies."
+        </p>
+</div>
+<!-- Native Pitch Contour & Waveform Canvas Representation -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/80 flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline">英音标准声调起伏 (Pitch Contour Curve)</span>
+<div class="flex items-center gap-2">
+<span class="flex items-center gap-1 font-label-mono-sm text-[10px] text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>母语声调
+            </span>
+<span class="flex items-center gap-1 font-label-mono-sm text-[10px] text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>你录制的音高
+            </span>
+</div>
+</div>
+<!-- SVG Pitch & Dynamic Waveform Visualizer -->
+<div class="w-full h-16 relative flex items-center justify-center overflow-hidden">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 320 64">
+<!-- Native Model Baseline (Smooth Cubic Bezier Curve) -->
+<path d="M 0,38 C 30,38 50,18 80,24 C 110,30 140,50 180,22 C 220,-2 260,34 320,20" fill="none" stroke="#4edea3" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- User Pitch Comparison (Dotted Line) -->
+<path d="M 0,42 C 32,40 52,24 80,26 C 112,28 138,46 178,28 C 218,8 262,30 320,24" fill="none" stroke="#c0c1ff" stroke-dasharray="3 3" stroke-width="1.8"></path>
+</svg>
+<!-- Dynamic Audio Bars Overlay -->
+<div class="absolute inset-0 flex items-end justify-between px-2 opacity-35 pointer-events-none" id="liveBars">
+<div class="w-1 bg-secondary rounded-full h-4"></div>
+<div class="w-1 bg-secondary rounded-full h-8"></div>
+<div class="w-1 bg-secondary rounded-full h-12"></div>
+<div class="w-1 bg-secondary rounded-full h-7"></div>
+<div class="w-1 bg-primary rounded-full h-10"></div>
+<div class="w-1 bg-primary rounded-full h-14"></div>
+<div class="w-1 bg-primary rounded-full h-9"></div>
+<div class="w-1 bg-secondary rounded-full h-5"></div>
+<div class="w-1 bg-secondary rounded-full h-11"></div>
+<div class="w-1 bg-secondary rounded-full h-15"></div>
+<div class="w-1 bg-primary rounded-full h-6"></div>
+<div class="w-1 bg-primary rounded-full h-10"></div>
+<div class="w-1 bg-secondary rounded-full h-13"></div>
+<div class="w-1 bg-secondary rounded-full h-7"></div>
+<div class="w-1 bg-secondary rounded-full h-4"></div>
+</div>
+</div>
+<div class="flex items-center justify-between text-outline font-label-mono-sm text-[10px]">
+<span>The proliferation...</span>
+<span>...engender a paradigm...</span>
+<span>...economies</span>
+</div>
+</div>
+<!-- Audio Action Bar -->
+<div class="flex items-center justify-between gap-space-sm pt-1">
+<!-- Replay Native Button -->
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-full bg-surface-container text-on-surface font-title-md text-body-sm active:scale-95 transition-transform" id="btnPlayNative" title="浏览器 TTS 合成英音，按 142 WPM 校准语速">
+<span class="material-symbols-outlined text-secondary text-lg" id="nativeIcon">play_arrow</span>
+<span id="nativeLabel">听考官母音</span>
+</button>
+<!-- Record Speaking Button -->
+<button class="flex-1 flex items-center justify-center gap-space-xs py-2.5 rounded-full bg-gradient-to-r from-primary-container to-secondary text-on-primary font-title-md text-body-sm shadow-[0_0_16px_rgba(78,222,163,0.3)] active:scale-95 transition-transform" id="btnRecord">
+<span class="material-symbols-outlined text-on-primary text-xl" id="recIcon">mic</span>
+<span id="recLabel">点击开始跟读</span>
+</button>
+</div>
+<!-- 本地录音回放（真实录音，数据不出浏览器） -->
+<div class="hidden flex-col gap-2 p-space-sm rounded-lg bg-surface-container-lowest/80 border border-outline-variant/30" id="recPanel">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-sm" id="recPanelIcon">graphic_eq</span>
+<span class="font-label-caps text-label-caps text-secondary" id="recStatusText">录音就绪</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-label-mono-sm text-label-mono-sm text-outline" id="recDuration">00:00</span>
+<span class="font-label-caps text-label-caps text-secondary" id="recTrBadge" title="录音时浏览器会同步转写字幕">● 自动转写</span>
+<button class="font-label-caps text-label-caps text-outline hover:text-error transition-colors" id="btnClearRec" type="button">清除</button>
+</div>
+</div>
+<audio class="w-full h-9" controls id="myAudio" preload="metadata"></audio>
+</div>
+<!-- 毛坯评分：本地声学分析，只有流畅度一个维度 -->
+<div class="hidden flex-col gap-3 p-space-md rounded-lg bg-surface-container-high/70 border border-secondary/30" id="roughPanel">
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">毛坯分 · 仅流畅度</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-on-surface font-bold" id="roughBand">—</span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">/ 9.0 · 练习参考</span>
+</div>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant" id="roughRate">—</span>
+<span class="font-label-caps text-label-caps text-outline mt-0.5" id="roughGap">—</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="p-space-xs rounded-lg bg-surface-container-lowest/70 flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-outline">语速</span>
+<span class="font-title-md text-title-md text-on-surface" id="mWpm">—</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-lowest/70 flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-outline">停顿</span>
+<span class="font-title-md text-title-md text-on-surface" id="mPause">—</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-lowest/70 flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps text-outline">语音占比</span>
+<span class="font-title-md text-title-md text-on-surface" id="mRatio">—</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="roughWhy">—</p>
+<div class="flex items-center gap-1.5 font-label-mono-sm text-[10px] text-outline">
+<span class="material-symbols-outlined text-xs">info</span>
+<span>仅含流利度信号（语速/停顿/静默比），不含发音、词汇、语法</span>
+</div>
+</div>
+<!-- Accent Match Diagnostic Score -->
+<div class="flex items-center justify-between p-space-xs rounded-lg bg-secondary/10 text-secondary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">auto_graph</span>
+<span class="font-label-caps text-label-caps" id="matchText">声调契合度 94% · 连读失爆符合标准</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm font-bold" id="matchBadge">Band 8.5</span>
+</div>
+</div>
+
+<!-- ================= AI 智能批改（BYOK · OpenRouter） ================= -->
+<div class="flex flex-col gap-space-md p-space-md rounded-xl bg-surface-container-high/70 border border-primary/30" id="aiScorePanel">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-primary text-xl">auto_awesome</span>
+      <span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">AI 智能批改</span>
+    </div>
+    <span class="font-label-mono-sm text-[10px] px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="aiModelBadge">OpenRouter</span>
+  </div>
+
+  <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+    录完音可以<span class="text-primary">自动转写</span>到这里；也可以手动敲入你要练习的内容，AI 会按雅思四项标准逐条打分并给出改写建议。
+  </p>
+
+  <div class="hidden flex-wrap items-center gap-2 p-space-xs rounded-lg bg-surface-container-lowest/80 border border-outline-variant/30" id="aiTrHint">
+    <span class="material-symbols-outlined text-secondary text-sm">graphic_eq</span>
+    <span class="font-label-caps text-label-caps text-secondary" id="aiTrStatus">等待录音</span>
+    <button class="ml-auto px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-caps text-label-caps active:scale-95 transition-transform disabled:opacity-40" id="btnAiReTranscribe" type="button" title="重新打开语音识别，请再点一次麦克风说话">重开识别</button>
+  </div>
+
+  <textarea
+    class="w-full min-h-[88px] p-space-sm rounded-lg bg-surface-container-lowest/90 border border-outline-variant/40 text-on-surface font-body-sm text-body-sm leading-relaxed resize-y focus:outline-none focus:border-primary/60 placeholder:text-outline"
+    id="aiTranscript"
+    placeholder="例如：I think AI will not make people lose their jobs. Because robots can do simple work, so people can do more creative work. For example, in hospital, AI help doctors read CT pictures very fast..."
+    rows="4"></textarea>
+
+  <div class="flex items-center gap-2">
+    <button
+      class="flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-full bg-primary text-on-primary font-title-md text-body-sm active:scale-95 transition-transform disabled:opacity-50 disabled:active:scale-100"
+      id="btnAiScore" type="button">
+      <span class="material-symbols-outlined text-on-primary text-lg" id="aiScoreIcon">auto_awesome</span>
+      <span id="aiScoreLabel">开始 AI 评分</span>
+    </button>
+    <button class="px-4 py-2.5 rounded-full bg-surface-container-lowest/80 border border-outline-variant/40 text-on-surface-variant font-label-caps text-label-caps active:scale-95 transition-transform" id="btnAiFill" type="button" title="用示例文本试一下">示例</button>
+  </div>
+
+  <p class="hidden font-body-sm text-body-sm text-error" id="aiError"></p>
+
+  <!-- 评分结果 -->
+  <div class="hidden flex-col gap-space-md scroll-mt-24" id="aiResult">
+    <div class="flex items-end justify-between p-space-sm rounded-lg bg-surface-container-lowest/80 border border-primary/20">
+      <div class="flex flex-col">
+        <span class="font-label-caps text-label-caps text-outline uppercase tracking-widest">AI 综合评分</span>
+        <div class="flex items-baseline gap-2">
+          <span class="font-headline-lg text-headline-lg text-primary font-bold" id="aiOverall">—</span>
+          <span class="font-label-mono-sm text-label-mono-sm text-outline">/ 9.0</span>
+        </div>
+      </div>
+      <span class="font-label-mono-sm text-label-mono-sm text-outline" id="aiUsage">—</span>
+    </div>
+
+    <div class="grid grid-cols-2 gap-2" id="aiCriteria"></div>
+
+    <div class="flex flex-col gap-1.5">
+      <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">做得好的地方</span>
+      <ul class="flex flex-col gap-1 font-body-sm text-body-sm text-on-surface-variant" id="aiStrengths"></ul>
+    </div>
+
+    <div class="flex flex-col gap-1.5">
+      <span class="font-label-caps text-label-caps text-error uppercase tracking-widest">需要提升</span>
+      <ul class="flex flex-col gap-1 font-body-sm text-body-sm text-on-surface-variant" id="aiWeaknesses"></ul>
+    </div>
+
+    <div class="flex flex-col gap-2">
+      <span class="font-label-caps text-label-caps text-tertiary uppercase tracking-widest">逐句升级</span>
+      <div class="flex flex-col gap-2" id="aiUpgrades"></div>
+    </div>
+
+    <div class="flex flex-col gap-1.5 p-space-sm rounded-lg bg-secondary/10 border border-secondary/25">
+      <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Band 9 参考答法</span>
+      <p class="font-body-sm text-body-sm text-on-surface leading-relaxed" id="aiBand9"></p>
+    </div>
+
+    <div class="flex items-start gap-1.5 p-space-xs rounded-lg bg-surface-container-lowest/70">
+      <span class="material-symbols-outlined text-tertiary text-sm shrink-0">lightbulb</span>
+      <span class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="aiNextStep"></span>
+    </div>
+  </div>
+</div>
+</section>
+<!-- Learning Motivation Floating Banner -->
+<section class="mt-space-lg p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-2xl">workspace_premium</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">每日词汇打卡挑战</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">已连续沉浸 12 天 · 击败 96% 的全球雅思冲分备考者</span>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interactions for active elements
+  const filterButtons = document.querySelectorAll('#topicFilterBar button');
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => {
+        b.className = 'px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform';
+      });
+      btn.className = 'px-space-sm py-1.5 rounded-full bg-secondary text-on-secondary font-label-caps text-label-caps whitespace-nowrap shadow-sm';
+    });
+  });
+
+  // ---------------- 真实录音：MediaRecorder + Web Audio 实时电平 ----------------
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const btn = $('btnRecord');
+    const label = $('recLabel');
+    const icon = $('recIcon');
+    const panel = $('recPanel');
+    const audioEl = $('myAudio');
+    const statusText = $('recStatusText');
+    const statusIcon = $('recPanelIcon');
+    const durText = $('recDuration');
+    const matchText = $('matchText');
+    const matchBadge = $('matchBadge');
+    const roughPanel = $('roughPanel');
+    const roughBand = $('roughBand');
+    const roughRate = $('roughRate');
+    const roughGap = $('roughGap');
+    const roughWhy = $('roughWhy');
+    const mWpm = $('mWpm');
+    const mPause = $('mPause');
+    const mRatio = $('mRatio');
+    const bars = Array.from(document.querySelectorAll('#liveBars > div'));
+
+    const TARGET_WPM = 142;   // 页面标注的母语音速
+    const MIN_PAUSE_MS = 250; // 超过 250ms 才算一次停顿
+
+    let stream = null, rec = null, chunks = [], ac = null, analyser = null, buf = null, raf = 0;
+    let startedAt = 0, timer = 0, state = 'idle', blobUrl = null;
+
+    const fmt = (ms) => {
+      const s = Math.floor(ms / 1000);
+      return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    };
+
+    function setUI(mode) {
+      state = mode;
+      btn.disabled = (mode === 'starting' || mode === 'busy');
+      btn.classList.toggle('ring-2', mode === 'recording');
+      btn.classList.toggle('ring-secondary', mode === 'recording');
+      if (mode === 'idle') { label.textContent = '点击开始跟读'; icon.textContent = 'mic'; }
+      if (mode === 'starting') { label.textContent = '正在打开麦克风…'; }
+      if (mode === 'recording') { label.textContent = '点击结束并试听'; icon.textContent = 'stop_circle'; }
+      if (mode === 'busy') { label.textContent = '处理中…'; }
+    }
+
+    function restoreBars() {
+      // 清掉内联高度，交还给 Tailwind 的 h-* 类
+      bars.forEach((b) => { b.style.height = ''; b.style.opacity = ''; });
+    }
+
+    function paintLevels() {
+      if (!analyser) return;
+      analyser.getByteTimeDomainData(buf);
+      let sum = 0;
+      for (let i = 0; i < buf.length; i++) { const x = (buf[i] - 128) / 128; sum += x * x; }
+      const rms = Math.sqrt(sum / buf.length);
+      const t = performance.now();
+      bars.forEach((b, i) => {
+        const wave = Math.sin(t / 90 + i * 0.7) * 0.5 + 0.5;
+        const v = Math.min(1, rms * (3.2 + (i % 3) * 0.7) * (0.55 + wave * 0.75));
+        b.style.height = (8 + v * 52) + 'px';
+        b.style.opacity = String(0.35 + v * 0.65);
+      });
+      raf = requestAnimationFrame(paintLevels);
+    }
+
+    function showError(msg) {
+      panel.classList.remove('hidden');
+      panel.classList.add('flex');
+      audioEl.style.display = 'none';
+      statusIcon.textContent = 'error';
+      statusText.textContent = msg;
+      statusText.classList.remove('text-secondary');
+      statusText.classList.add('text-error');
+      durText.textContent = '';
+    }
+
+    async function start() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showError('当前浏览器不支持录音，请换 Chrome / Edge');
+        return;
+      }
+      if (!window.isSecureContext) {
+        showError(location.protocol === 'file:'
+          ? '浏览器禁止 file:// 使用麦克风。请在文件所在目录运行 python -m http.server 8787，再打开 http://localhost:8787/lexis-recorder.html'
+          : '需要 HTTPS 或 localhost 才能使用麦克风');
+        return;
+      }
+      setUI('starting');
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({
+          audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }
+        });
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        ac = new Ctx();
+        const source = ac.createMediaStreamSource(stream);
+        analyser = ac.createAnalyser();
+        analyser.fftSize = 512;
+        source.connect(analyser);
+        buf = new Uint8Array(analyser.fftSize);
+
+        const types = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'];
+        const mimeType = types.find(t => window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t));
+        rec = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
+        chunks = [];
+        rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+        rec.onerror = (e) => showError('录音出错：' + ((e.error && e.error.name) || 'unknown'));
+
+        rec.start(200);
+        startedAt = performance.now();
+        timer = setInterval(() => { durText.textContent = fmt(performance.now() - startedAt); }, 200);
+        setUI('recording');
+        paintLevels();
+        // 并行启动实时语音识别（边说边出字，结束后自动填进 AI 批改框）
+        if (typeof window.NATIVEAI_SR_START === 'function') {
+          try { window.NATIVEAI_SR_START(); } catch (_) {}
+        }
+      } catch (err) {
+        setUI('idle');
+        if (err && err.name === 'NotAllowedError') showError('麦克风权限被拒绝，请在地址栏左侧允许麦克风后重试');
+        else if (err && err.name === 'NotFoundError') showError('没有找到麦克风设备');
+        else showError('无法开始录音：' + ((err && err.message) || err));
+      }
+    }
+
+    function cleanup() {
+      cancelAnimationFrame(raf);
+      restoreBars();
+      if (stream) stream.getTracks().forEach(t => t.stop());
+      if (ac) { try { ac.close(); } catch (_) {} }
+      stream = null; ac = null; analyser = null; rec = null;
+    }
+
+    function stop() {
+      if (!rec || rec.state === 'inactive') return;
+      setUI('busy');
+      clearInterval(timer);
+      const durationMs = performance.now() - startedAt;
+      rec.onstop = () => {
+        const blob = new Blob(chunks, { type: (rec && rec.mimeType) || 'audio/webm' });
+        if (blobUrl) URL.revokeObjectURL(blobUrl);
+        blobUrl = URL.createObjectURL(blob);
+        audioEl.style.display = '';
+        audioEl.src = blobUrl;
+        panel.classList.remove('hidden');
+        panel.classList.add('flex');
+        statusIcon.textContent = 'graphic_eq';
+        statusText.textContent = '我的录音 · 仅保存在本机';
+        statusText.classList.add('text-secondary');
+        statusText.classList.remove('text-error');
+        durText.textContent = fmt(durationMs);
+        matchText.textContent = '已录制 ' + (durationMs / 1000).toFixed(1) + 's · 本地分析中…';
+        matchBadge.textContent = '本地';
+        cleanup();
+        setUI('idle');
+        label.textContent = '再录一次';
+        audioEl.play().catch(() => {});
+        runRoughScore(blob, durationMs);
+        // 收尾实时识别：停止识别器并把已识别文字定稿到 AI 文本框
+        if (typeof window.NATIVEAI_SR_STOP === 'function') {
+          try { window.NATIVEAI_SR_STOP(); } catch (_) {}
+        }
+      };
+      rec.stop();
+    }
+
+    // ---------- 毛坯分：本地声学分析（不解码文本，只测节奏） ----------
+    // 本页是固定跟读句，词数直接从 DOM 取，所以不需要 ASR 也能算准语速。
+    function sentenceWords() {
+      const el = $('shadowSentence');
+      const txt = (el ? el.textContent : '').replace(/["“”]/g, ' ').replace(/\s+/g, ' ').trim();
+      return txt ? txt.split(' ').filter(Boolean).length : 13;
+    }
+
+    function decodeFrames(blob) {
+      return new Promise((resolve, reject) => {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new Ctx();
+        const fr = new FileReader();
+        fr.onerror = () => reject(new Error('读取录音失败'));
+        fr.onload = () => {
+          ctx.decodeAudioData(fr.result.slice(0)).then((buffer) => {
+            const sr = buffer.sampleRate;
+            const data = buffer.getChannelData(0);
+            const step = Math.max(1, Math.floor(sr * 0.02)); // 20ms 一帧
+            const rms = [];
+            for (let i = 0; i < data.length; i += step) {
+              let sum = 0, n = 0;
+              for (let j = i; j < Math.min(i + step, data.length); j++) { sum += data[j] * data[j]; n++; }
+              rms.push(Math.sqrt(sum / Math.max(1, n)));
+            }
+            resolve({ durationMs: buffer.duration * 1000, frameMs: (step / sr) * 1000, rms });
+          }).catch(() => reject(new Error('浏览器无法解码该录音格式'))).finally(() => {
+            try { ctx.close(); } catch (_) {}
+          });
+        };
+        fr.readAsArrayBuffer(blob);
+      });
+    }
+
+    // 自适应阈值切语音段：取 20 分位当噪声底，避免“安静房间 vs 有风扇”两种场景用死阈值
+    function analyseFrames({ durationMs, frameMs, rms }) {
+      const sorted = [...rms].sort((a, b) => a - b);
+      const p20 = sorted[Math.floor(sorted.length * 0.2)] || 0;
+      const thr = Math.max(0.012, p20 * 3);
+      const voiced = rms.map((v) => v > thr);
+
+      for (let i = 0; i < voiced.length; i++) {           // 80ms 内的抖动并回语音
+        if (!voiced[i]) {
+          let j = i; while (j < voiced.length && !voiced[j]) j++;
+          if (j - i <= 4 && i > 0 && j < voiced.length) for (let k = i; k < j; k++) voiced[k] = true;
+          i = j;
+        }
+      }
+      for (let i = 0; i < voiced.length; i++) {           // 40ms 以下的孤立噪声丢掉
+        if (voiced[i]) {
+          let j = i; while (j < voiced.length && voiced[j]) j++;
+          if (j - i <= 2 && i > 0 && j < voiced.length) for (let k = i; k < j; k++) voiced[k] = false;
+          i = j;
+        }
+      }
+
+      const regions = [];
+      let start = -1;
+      for (let i = 0; i < voiced.length; i++) {
+        if (voiced[i] && start < 0) start = i;
+        if (!voiced[i] && start >= 0) { regions.push([start, i]); start = -1; }
+      }
+      if (start >= 0) regions.push([start, voiced.length]);
+
+      const toMs = (f) => f * frameMs;
+      const speechMs = regions.reduce((a, [s, e]) => a + toMs(e - s), 0);
+      const pauses = [];
+      for (let i = 1; i < regions.length; i++) {
+        const p = { startMs: toMs(regions[i - 1][1]), endMs: toMs(regions[i][0]) };
+        p.durationMs = p.endMs - p.startMs;
+        if (p.durationMs >= MIN_PAUSE_MS) pauses.push(p);
+      }
+      return { durationMs, speechMs, pauses, regions, silenceRatio: 1 - speechMs / Math.max(1, durationMs) };
+    }
+
+    function roughScore(a, words) {
+      if (a.speechMs < 300) {
+        return { band: 4, wpm: 0, maxPause: 0, pauses: 0, why: '几乎没检测到语音，检查麦克风或重录一次' };
+      }
+      // 语速用“净说话时长”算（去掉停顿），也就是发音速率，更接近评分里的流利度信号
+      const wpm = (words * 60000) / Math.max(a.speechMs, 300);
+      const maxPause = a.pauses.reduce((m, p) => Math.max(m, p.durationMs), 0);
+      const dev = Math.abs(wpm - TARGET_WPM);
+
+      let band;
+      if (dev <= 12) band = 8;
+      else if (dev <= 25) band = 7.5;
+      else if (dev <= 40) band = 7;
+      else if (dev <= 60) band = 6;
+      else if (dev <= 85) band = 5.5;
+      else band = 5;
+
+      if (maxPause >= 2000) band -= 1;
+      else if (maxPause >= 1000) band -= 0.5;
+      if (a.pauses.length >= 4) band -= 0.5;
+      if (a.silenceRatio > 0.45) band -= 0.5;
+      band = Math.max(4, Math.min(8.5, Math.round(band * 2) / 2));
+
+      let why;
+      if (maxPause >= 2000) why = `最长停顿 ${(maxPause / 1000).toFixed(1)}s，明显打断了意群`;
+      else if (wpm < TARGET_WPM * 0.85) why = `语速比目标慢约 ${Math.round((1 - wpm / TARGET_WPM) * 100)}%，节奏偏拖`;
+      else if (wpm > TARGET_WPM * 1.2) why = `语速比目标快约 ${Math.round((wpm / TARGET_WPM - 1) * 100)}%，容易吞音`;
+      else if (a.pauses.length >= 3) why = `停顿 ${a.pauses.length} 处，意群切得偏碎`;
+      else why = '节奏接近母语目标，保持这个状态';
+
+      return { band, wpm, maxPause, pauses: a.pauses.length, why };
+    }
+
+    async function runRoughScore(blob, durationMs) {
+      roughPanel.classList.remove('hidden');
+      roughPanel.classList.add('flex');
+      roughBand.textContent = '…';
+      roughRate.textContent = '分析中';
+      roughGap.textContent = '本地解码';
+      mWpm.textContent = '…'; mPause.textContent = '…'; mRatio.textContent = '…';
+      roughWhy.textContent = '正在切分语音段与停顿…';
+
+      try {
+        const frames = await decodeFrames(blob);
+        const a = analyseFrames(frames);
+        if (a.speechMs < 300) throw new Error('几乎没检测到语音，检查一下麦克风或重录一次');
+
+        const words = sentenceWords();
+        const r = roughScore(a, words);
+
+        roughBand.textContent = r.band.toFixed(1);
+        roughRate.textContent = `${Math.round(r.wpm)} WPM`;
+        roughGap.textContent = `目标 ${TARGET_WPM} · ${words} 词`;
+        mWpm.textContent = `${Math.round(r.wpm)}`;
+        mPause.textContent = r.pauses ? `${r.pauses} 处` : '无';
+        mRatio.textContent = `${Math.round((1 - a.silenceRatio) * 100)}%`;
+        roughWhy.textContent = r.why;
+
+        matchText.textContent = `毛坯分 ${r.band.toFixed(1)} · 仅流畅度维度`;
+        matchBadge.textContent = '练习参考';
+        matchBadge.classList.remove('text-secondary');
+        matchBadge.classList.add('text-primary');
+      } catch (err) {
+        roughBand.textContent = '—';
+        roughRate.textContent = '未能分析';
+        roughGap.textContent = '';
+        mWpm.textContent = '—'; mPause.textContent = '—'; mRatio.textContent = '—';
+        roughWhy.textContent = (err && err.message) || '本地分析失败，录音已保留';
+      }
+    }
+
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (state === 'recording') stop();
+      else if (state === 'idle') start();
+    });
+
+    $('btnClearRec').addEventListener('click', () => {
+      if (blobUrl) URL.revokeObjectURL(blobUrl);
+      blobUrl = null;
+      audioEl.removeAttribute('src');
+      audioEl.load();
+      audioEl.style.display = '';
+      panel.classList.add('hidden');
+      panel.classList.remove('flex');
+      statusIcon.textContent = 'graphic_eq';
+      statusText.textContent = '录音就绪';
+      statusText.classList.add('text-secondary');
+      statusText.classList.remove('text-error');
+      matchText.textContent = '声调契合度 94% · 连读失爆符合标准';
+      matchBadge.textContent = 'Band 8.5';
+      matchBadge.classList.add('text-secondary');
+      matchBadge.classList.remove('text-primary');
+      roughPanel.classList.add('hidden');
+      roughPanel.classList.remove('flex');
+      roughBand.textContent = '—';
+      roughRate.textContent = '—';
+      roughGap.textContent = '—';
+      roughWhy.textContent = '—';
+      mWpm.textContent = '—'; mPause.textContent = '—'; mRatio.textContent = '—';
+      durText.textContent = '00:00';
+      label.textContent = '点击开始跟读';
+      icon.textContent = 'mic';
+      // 清掉转写提示（不清文本框，保留用户已经写好的内容）
+      const trHint = document.getElementById('aiTrHint');
+      const trStatus = document.getElementById('aiTrStatus');
+      if (trHint) trHint.classList.add('hidden');
+      if (trStatus) trStatus.textContent = '等待录音';
+    });
+  })();
+
+  // ---------------- 录音自动转写：Web Speech API 实时并行识别 ----------------
+  /*  重要事实（已实测）：Chrome 的 SpeechRecognition 只接受「真实麦克风输入」。
+   *  把 blob 解码后接 MediaStreamDestination 喂给它，识别器一个事件都不会触发
+   *  （onstart / audiostart / result / error 全部静默）。
+   *  → 所以正确做法是：录音的同时并行启动识别器，边说边出字。
+   *  全程在浏览器本地完成，音频和文字都不上传。                          */
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const btnRe    = $('btnAiReTranscribe');
+    const hintBox  = $('aiTrHint');
+    const hintText = $('aiTrStatus');
+    const ta       = $('aiTranscript');
+    if (!ta) return;
+
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const supported = !!SR;
+
+    // 供录音模块调用：开始 / 结束 实时识别
+    window.NATIVEAI_SR_START = null;
+    window.NATIVEAI_SR_STOP  = null;
+
+    function setHint(text, tone) {
+      if (!hintBox) return;
+      hintBox.classList.remove('hidden');
+      hintBox.classList.add('flex');
+      hintText.textContent = text;
+      hintText.classList.remove('text-secondary', 'text-outline', 'text-error', 'text-primary');
+      hintText.classList.add(tone || 'text-secondary');
+    }
+
+    if (!supported) {
+      if (btnRe) { btnRe.disabled = true; btnRe.title = '当前浏览器不支持语音识别'; }
+      setHint('当前浏览器不支持自动转写（建议 Chrome / Edge），请手动输入文字', 'text-outline');
+    } else {
+      setHint('录音时会自动转成文字', 'text-outline');
+    }
+
+    // ---- 实时识别状态 ----
+    let sr = null;        // 当前 SpeechRecognition 实例
+    let srFinal = '';     // 已确认的最终文本
+    let srLive  = '';     // 当前这句的临时文本
+    let srText = '';      // 本轮识别到的完整文本（final + live）
+    let srErr  = null;
+
+    function writeToBox(text) {
+      if (!text) return;
+      ta.value = text;
+      ta.scrollTop = ta.scrollHeight;
+    }
+
+    function startRecognizer() {
+      if (!supported) return;
+      stopRecognizer();       // 先清掉上一轮
+      srFinal = ''; srLive = ''; srText = ''; srErr = null;
+
+      try {
+        sr = new SR();
+      } catch (_) {
+        sr = null;
+        return;
+      }
+      sr.lang = 'en-US';
+      sr.interimResults = true;
+      sr.continuous = true;      // 长句不断句
+      sr.maxAlternatives = 1;
+
+      sr.onresult = (e) => {
+        let interim = '';
+        for (let i = e.resultIndex; i < e.results.length; i++) {
+          const r = e.results[i];
+          if (r.isFinal) srFinal += r[0].transcript + ' ';
+          else interim += r[0].transcript;
+        }
+        srLive = interim;
+        srText = (srFinal + interim).trim();
+        writeToBox(srText);
+        if (srText) setHint('转写中 · ' + srText.length + ' 字符', 'text-primary');
+      };
+
+      sr.onerror = (e) => {
+        const code = (e && e.error) || 'unknown';
+        if (code === 'no-speech') return;      // 静音很正常，不当错误
+        srErr = code === 'not-allowed' ? '麦克风权限被拒绝，无法转写'
+          : code === 'audio-capture' ? '找不到音频输入设备'
+          : '转写出错：' + code;
+        setHint(srErr, 'text-error');
+      };
+
+      sr.onend = () => { sr = null; };
+
+      try { sr.start(); } catch (_) { sr = null; }
+    }
+
+    function stopRecognizer() {
+      if (!sr) return;
+      try { sr.stop(); } catch (_) {}
+      try { sr.abort(); } catch (_) {}
+      sr = null;
+    }
+
+    // 录音开始时并行启动识别
+    window.NATIVEAI_SR_START = startRecognizer;
+
+    // 录音结束时收尾：停识别、把已识别文本定稿到文本框
+    window.NATIVEAI_SR_STOP = () => {
+      const text = srText || (srFinal + srLive).trim();
+      stopRecognizer();
+      if (text && text.length >= 3) {
+        writeToBox(text);
+        setHint('转写完成 · ' + text.length + ' 字符，已填入下方文本框', 'text-secondary');
+      } else if (!srErr) {
+        setHint('没识别到内容，请手动输入文字', 'text-outline');
+      }
+      return text;
+    };
+
+    if (btnRe) {
+      btnRe.addEventListener('click', () => {
+        if (!supported) { setHint('当前浏览器不支持自动转写，请手动输入文字', 'text-outline'); return; }
+        // 重新开始一轮实时识别（用户需要再点一次麦克风说话）
+        startRecognizer();
+        setHint('已重新打开识别，请再点一次麦克风按钮说话', 'text-primary');
+      });
+    }
+  })();
+
+  // ---------------- 听考官母音：浏览器 TTS + 逐词高亮 ----------------
+  (() => {
+    const btn = document.getElementById('btnPlayNative');
+    const p = document.getElementById('shadowSentence');
+    if (!btn || !p) return;
+    const icon = document.getElementById('nativeIcon');
+    const label = document.getElementById('nativeLabel');
+    const timeEl = document.getElementById('nativeTime');
+    const synth = window.speechSynthesis;
+
+    const RATE = 0.88;          // 默认英文 TTS 约 165-175 wpm，压到 142 附近
+    const TARGET_WPM = 142;
+
+    if (!synth) {
+      btn.disabled = true;
+      label.textContent = '不支持语音合成';
+      return;
+    }
+
+    // 1) 句子拆成词 span，保留原有加粗/配色结构
+    const wordSpans = [];
+    (function wrap(node) {
+      Array.from(node.childNodes).forEach((n) => {
+        if (n.nodeType === Node.TEXT_NODE) {
+          if (!n.textContent.trim()) return;
+          const frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach((t) => {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(t)); return; }
+            const s = document.createElement('span');
+            s.textContent = t;
+            wordSpans.push(s);
+            frag.appendChild(s);
+          });
+          n.replaceWith(frag);
+        } else if (n.nodeType === Node.ELEMENT_NODE) {
+          wrap(n);
+        }
+      });
+    })(p);
+
+    const text = p.textContent.replace(/\s+/g, ' ').trim();
+    const ranges = [...text.matchAll(/\S+/g)].map((m) => [m.index, m.index + m[0].length]);
+    const words = ranges.length;
+    const expectedMs = Math.round((words / TARGET_WPM) * 60000);
+
+    const fmt = (ms) => {
+      const s = Math.floor(ms / 1000);
+      return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    };
+
+    let speaking = false, cur = -1, startedAt = 0, raf = 0;
+
+    function paint(i) {
+      if (i === cur) return;
+      if (cur >= 0 && wordSpans[cur]) wordSpans[cur].classList.remove('text-secondary');
+      cur = i;
+      if (i >= 0 && wordSpans[i]) wordSpans[i].classList.add('text-secondary');
+    }
+
+    function reset() {
+      speaking = false;
+      cancelAnimationFrame(raf);
+      paint(-1);
+      icon.textContent = 'play_arrow';
+      label.textContent = '听考官母音';
+      timeEl.textContent = '00:00 / ' + fmt(expectedMs);
+    }
+
+    // 尽量挑英音：en-GB 优先，其次名称里带 UK / Sonia / Ryan 等
+    function pickVoice() {
+      const vs = synth.getVoices() || [];
+      const score = (v) => {
+        const l = (v.lang || '').toLowerCase();
+        let s = 0;
+        if (l === 'en-gb') s += 100;
+        else if (l.startsWith('en')) s += 50;
+        if (/sonia|ryan|george|hazel|serena|uk english/i.test(v.name || '')) s += 40;
+        if (/natural|neural/i.test(v.name || '')) s += 20;
+        if (v.localService) s += 5;
+        return s;
+      };
+      return vs.slice().sort((a, b) => score(b) - score(a))[0] || null;
+    }
+
+    function tick() {
+      if (!speaking) return;
+      timeEl.textContent = fmt(performance.now() - startedAt) + ' / ' + fmt(expectedMs);
+      raf = requestAnimationFrame(tick);
+    }
+
+    function play() {
+      const u = new SpeechSynthesisUtterance(text);
+      const v = pickVoice();
+      if (v) u.voice = v;
+      u.lang = (v && v.lang) || 'en-GB';
+      u.rate = RATE;
+      u.pitch = 1;
+
+      u.onstart = () => {
+        speaking = true;
+        startedAt = performance.now();
+        icon.textContent = 'stop_circle';
+        label.textContent = '停止试听';
+        tick();
+      };
+      u.onboundary = (e) => {
+        if (e.name && e.name !== 'word') return;
+        const i = ranges.findIndex(([a, b]) => e.charIndex >= a && e.charIndex < b);
+        if (i >= 0) paint(i);
+      };
+      u.onend = reset;
+      u.onerror = reset;
+
+      synth.cancel();
+      setTimeout(() => synth.speak(u), 30);
+    }
+
+    btn.addEventListener('click', () => {
+      if (speaking) { synth.cancel(); reset(); return; }
+      play();
+    });
+
+    timeEl.textContent = '00:00 / ' + fmt(expectedMs);
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.35)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-gutter-sm"><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="hub" href="#"><span class="material-symbols-outlined text-2xl">dashboard</span><span class="font-label-caps text-label-caps">训练中心</span></a><a class="flex flex-col items-center justify-center -translate-y-2 min-w-[52px] min-h-[52px] text-on-surface-variant transition-transform active:scale-95" data-path="examiner" href="#"><div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary-container via-primary to-secondary flex items-center justify-center shadow-[0_0_16px_rgba(78,222,163,0.35)]"><span class="material-symbols-outlined text-on-primary text-2xl">graphic_eq</span></div><span class="font-label-caps text-label-caps mt-1 text-on-surface">模拟考官</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="report" href="#"><span class="material-symbols-outlined text-2xl">insights</span><span class="font-label-caps text-label-caps">深度精修</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] transition-colors text-secondary" data-path="lexis-bank" href="#"><span class="material-symbols-outlined text-2xl">auto_awesome</span><span class="font-label-caps text-label-caps">高分思维</span></a></div></nav><script id="symbols-fallback">
+/* ---- Material Symbols fallback ----------------------------------------
+   Material Symbols icons are ligatures: the element's text content is the
+   icon NAME ("mic", "play_arrow", ...) and the font renders it as a glyph.
+   If the webfont never loads (offline, blocked CDN, slow network), the
+   name leaks through as ordinary English text.
+   This checks whether the font actually applied; if not, it swaps in inline
+   SVG from the small subset of icons this page uses.                     */
+(() => {
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  // Material Symbols path data (24x24 viewBox) for the icons used on this page.
+  const PATHS = {
+    mic: 'M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5-3c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V22h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z',
+    play_arrow: 'M8 5v14l11-7z',
+    graphic_eq: 'M7 18h2V6H7v12zm4 0h2v-8h-2v8zm4 0h2V9h-2v9zm4 0h2V3h-2v15z',
+    record_voice_over: 'M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.49 6-3.31 6-6.72h-1.7z',
+    auto_graph: 'M5 9.2h3V19H5V9.2zM10.6 5h2.8v14h-2.8V5zm5.6 8H19v6h-2.8v-6z',
+    volume_up: 'M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z',
+    arrow_forward: 'M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z',
+    expand_more: 'M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z',
+    star: 'M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z',
+    verified: 'M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 23.04 12 21.47l3.4 1.57 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z',
+    info: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z',
+    psychology: 'M9 3c-1.27 0-2.4.8-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-4.28c.59-.35.98-.99.98-1.72 0-1.05-.63-1.95-1.5-2.37V5c0-1.1-.9-2-2-2h-1.18C14.4 3.8 13.27 3 12 3H9zm3 6c-.83 0-1.5.67-1.5 1.5S11.17 12 12 12s1.5-.67 1.5-1.5S12.83 9 12 9zm-3 3c-.83 0-1.5.67-1.5 1.5S8.17 15 9 15s1.5-.67 1.5-1.5S9.83 12 9 12zm6.5 1.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5z',
+    psychology_alt: 'M9 3c-1.27 0-2.4.8-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-4.28c.59-.35.98-.99.98-1.72 0-1.05-.63-1.95-1.5-2.37V5c0-1.1-.9-2-2-2h-1.18C14.4 3.8 13.27 3 12 3H9zm3 6c-.83 0-1.5.67-1.5 1.5S11.17 12 12 12s1.5-.67 1.5-1.5S12.83 9 12 9zm-3 3c-.83 0-1.5.67-1.5 1.5S8.17 15 9 15s1.5-.67 1.5-1.5S9.83 12 9 12z',
+    check_circle: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z',
+    local_fire_department: 'M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8c0-5.39-2.59-10.2-6.5-13.33z',
+    delete: 'M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z',
+    refresh: 'M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-8 8s3.58 8 8 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z',
+    close: 'M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z',
+    double_edges: 'M4 5h2v14H4zm7 0h2v14h-2z',
+    search: 'M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z',
+    dashboard: 'M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z',
+    insights: 'M21 8c-1.45 0-2.26 1.44-1.93 2.51l-3.55 3.56c-.79-.41-1.82-.07-2.25.74L11 20 5.47 14.47c-.31-.45-.89-.72-1.46-.66L1 15V4c0-1.1.9-2 2-2h12v6zm-3-1.5V6H4v9h2.5l6.02 6.36.67-.9-.06-.05-.38-.51-5.9-6.35 3.24-3.24c.53.36 1.16.64 1.91.64z',
+    auto_awesome: 'M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L10 7l-1.25-2.75L6.5 3 5.25 5.75 3 7l2.25 1.25L6.5 11 7.75 8.75 10 7.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z',
+    workspace_premium: 'M12 2l2.9 6.26 6.85.72-5.08 4.63 1.4 6.76L12 16.93 5.93 20.37l1.4-6.76-5.08-4.63 6.85-.72L12 2z',
+  };
+
+  function svgFor(name) {
+    const d = PATHS[name];
+    if (!d) return null;
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', '1em');
+    svg.setAttribute('height', '1em');
+    svg.setAttribute('fill', 'currentColor');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.style.verticalAlign = '-0.125em';
+    const path = document.createElementNS(SVG_NS, 'path');
+    path.setAttribute('d', d);
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function applyFallback(scope) {
+    const nodes = (scope || document).querySelectorAll('.material-symbols-outlined');
+    nodes.forEach(el => {
+      if (el.dataset.svgFallback === '1') return;
+      const name = (el.textContent || '').trim();
+      const svg = svgFor(name);
+      if (!svg) return;
+      el.dataset.svgFallback = '1';
+      el.textContent = '';
+      el.appendChild(svg);
+    });
+  }
+
+  function fontLoaded() {
+    if (!document.fonts || !document.fonts.check) return true; // can't tell -> trust it
+    return document.fonts.check('24px "Material Symbols Outlined"');
+  }
+
+  function init() {
+    // Give the webfont a moment to arrive, then verify it actually applied.
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => {
+        if (!fontLoaded()) {
+          console.warn('[symbols] Material Symbols webfont unavailable -> inline SVG fallback');
+          applyFallback();
+        }
+      }).catch(() => {});
+    }
+    // Safety net: if after 3s the font still isn't usable, fall back anyway.
+    setTimeout(() => {
+      if (!fontLoaded()) applyFallback();
+    }, 3000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script><script id="ai-scoring">
+/* ==================== AI 智能批改 ====================
+ * 通过一个轻量代理调用 OpenRouter（key 只存在服务端，前端拿不到）。
+ *
+ * 部署完 Worker 后，把下面的地址换成你自己的：
+ *   window.NATIVEAI_SCORE_ENDPOINT = 'https://nativeai-score.xxx.workers.dev/api/score';
+ */
+window.NATIVEAI_SCORE_ENDPOINT = window.NATIVEAI_SCORE_ENDPOINT || '/api/score';
+
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const panel     = $('aiScorePanel');
+  if (!panel) return;
+
+  const ta        = $('aiTranscript');
+  const btn       = $('btnAiScore');
+  const btnFill   = $('btnAiFill');
+  const label     = $('aiScoreLabel');
+  const icon      = $('aiScoreIcon');
+  const errBox    = $('aiError');
+  const result    = $('aiResult');
+  const overall   = $('aiOverall');
+  const usageEl   = $('aiUsage');
+  const critBox   = $('aiCriteria');
+  const strList   = $('aiStrengths');
+  const weakList  = $('aiWeaknesses');
+  const upgBox    = $('aiUpgrades');
+  const band9El   = $('aiBand9');
+  const nextEl    = $('aiNextStep');
+  const modelBadge= $('aiModelBadge');
+
+  const CRITERIA_META = [
+    { key: 'fluency_coherence', label: '流利度与连贯' },
+    { key: 'lexical_resource',  label: '词汇资源' },
+    { key: 'grammatical_range', label: '语法多样性' },
+    { key: 'pronunciation',     label: '发音（估）' },
+  ];
+
+  const SAMPLE = 'I think AI will not make people lose their jobs. Because robots can do simple work, so people can do more creative work. For example, in hospital, AI help doctors read CT pictures very fast, but doctor still talk to patient. So I think AI is a tool, not replace people.';
+
+  let busy = false;
+
+  function setBusy(on) {
+    busy = on;
+    btn.disabled = on;
+    btn.classList.toggle('opacity-60', on);
+    label.textContent = on ? 'AI 正在评分…' : '开始 AI 评分';
+    icon.textContent = on ? 'hourglass_top' : 'auto_awesome';
+  }
+
+  function showError(msg) {
+    errBox.textContent = msg;
+    errBox.classList.remove('hidden');
+  }
+  function clearError() {
+    errBox.classList.add('hidden');
+    errBox.textContent = '';
+  }
+
+  function bandColor(b) {
+    if (b >= 7.5) return 'text-secondary';
+    if (b >= 6.5) return 'text-primary';
+    if (b >= 5.5) return 'text-tertiary';
+    return 'text-error';
+  }
+
+  function renderCriteria(criteria) {
+    critBox.innerHTML = '';
+    CRITERIA_META.forEach(({ key, label: lbl }) => {
+      const c = criteria?.[key];
+      if (!c) return;
+      const band = Number(c.band);
+      const card = document.createElement('div');
+      card.className = 'p-space-xs rounded-lg bg-surface-container-lowest/70 flex flex-col gap-1';
+      card.innerHTML =
+        '<div class="flex items-center justify-between">' +
+          '<span class="font-label-caps text-label-caps text-outline">' + lbl + '</span>' +
+          '<span class="font-title-md text-title-md font-bold ' + bandColor(band) + '">' + band.toFixed(1) + '</span>' +
+        '</div>' +
+        '<p class="font-body-sm text-[11px] leading-snug text-on-surface-variant"></p>';
+      card.querySelector('p').textContent = c.note || '';
+      critBox.appendChild(card);
+    });
+  }
+
+  function renderList(el, items) {
+    el.innerHTML = '';
+    (items || []).forEach((t) => {
+      const li = document.createElement('li');
+      li.className = 'flex gap-1.5';
+      li.innerHTML = '<span class="text-outline shrink-0">·</span><span></span>';
+      li.querySelector('span:last-child').textContent = t;
+      el.appendChild(li);
+    });
+  }
+
+  function renderUpgrades(items) {
+    upgBox.innerHTML = '';
+    (items || []).forEach((u) => {
+      const box = document.createElement('div');
+      box.className = 'flex flex-col gap-1 p-space-xs rounded-lg bg-surface-container-lowest/70 border border-outline-variant/30';
+      box.innerHTML =
+        '<div class="flex flex-wrap items-center gap-1 font-body-sm text-[12px]">' +
+          '<span class="line-through text-outline"></span>' +
+          '<span class="text-outline">→</span>' +
+          '<span class="text-secondary font-semibold"></span>' +
+        '</div>' +
+        '<p class="font-body-sm text-[11px] leading-snug text-on-surface-variant"></p>';
+      const spans = box.querySelectorAll('span');
+      spans[0].textContent = u.original || '';
+      spans[2].textContent = u.better || '';
+      box.querySelector('p').textContent = u.why || '';
+      upgBox.appendChild(box);
+    });
+  }
+
+  async function score() {
+    if (busy) return;
+    clearError();
+    const transcript = (ta.value || '').trim();
+    if (transcript.length < 15) {
+      showError('再多说几句吧（至少 15 个字符），这样 AI 才能给出有意义的评分。');
+      return;
+    }
+    if (!window.NATIVEAI_SCORE_ENDPOINT || window.NATIVEAI_SCORE_ENDPOINT === '/api/score') {
+      // 仍然尝试请求；本地开发时用 mock 代理
+    }
+
+    setBusy(true);
+    try {
+      const resp = await fetch(window.NATIVEAI_SCORE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          transcript,
+          question: 'Will AI make ordinary people lose their jobs? (IELTS Speaking Part 3)',
+          part: '3',
+          topic: 'Artificial intelligence and the future of work',
+        }),
+      });
+
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok || !data.ok) {
+        showError(data.error || ('评分失败（HTTP ' + resp.status + '）'));
+        return;
+      }
+
+      const r = data.result || {};
+      overall.textContent = Number(r.overall || 0).toFixed(1);
+      overall.className = 'font-headline-lg text-headline-lg font-bold ' + bandColor(Number(r.overall || 0));
+      modelBadge.textContent = (data.model || 'OpenRouter').split('/').pop();
+
+      if (data.usage) {
+        const t = (data.usage.total_tokens || 0);
+        usageEl.textContent = t ? (t + ' tokens') : '';
+      } else {
+        usageEl.textContent = '';
+      }
+
+      renderCriteria(r.criteria);
+      renderList(strList, r.strengths);
+      renderList(weakList, r.weaknesses);
+      renderUpgrades(r.upgrades);
+      band9El.textContent = r.band9_sample || '';
+      nextEl.textContent = r.next_step || '';
+
+      result.classList.remove('hidden');
+      result.classList.add('flex');
+      // 底栏是 fixed 的 h-16(+safe-area)，滚过去时留出空间避免被遮住
+      requestAnimationFrame(() => {
+        const top = result.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top, behavior: 'smooth' });
+      });
+    } catch (e) {
+      showError('网络请求失败：' + (e.message || e) + '（检查代理地址是否已部署）');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  btn.addEventListener('click', score);
+  btnFill.addEventListener('click', () => {
+    ta.value = SAMPLE;
+    ta.focus();
+    clearError();
+  });
+})();
+</script></body></html>

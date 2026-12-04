@@ -1,0 +1,15 @@
+{
+  "name": "nativeai-score",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IELTS scoring proxy for NativeAI (OpenRouter BYOK)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
